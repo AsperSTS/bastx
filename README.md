@@ -1,6 +1,26 @@
+<div align="center">
+
 # bastX
 
-Monitor TUI ligero en Go para VPS Linux. Usa unos 10 MB de RAM y no deja procesos al cerrarlo.
+**Monitor TUI ligero en Go para VPS Linux.** Usa unos 10 MB de RAM y no deja procesos al cerrarlo.
+
+![Go](https://img.shields.io/badge/Go-TUI-00ADD8?logo=go&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-VPS-FCC624?logo=linux&logoColor=black)
+![Licencia](https://img.shields.io/badge/licencia-MIT-blue)
+
+<img src="screenshots/resumen.png" width="92%" alt="Resumen de bastX con datos demo">
+
+<table>
+  <tr>
+    <td width="33%"><img src="screenshots/sistema.png" alt="Sistema"></td>
+    <td width="33%"><img src="screenshots/servicios.png" alt="Servicios"></td>
+    <td width="33%"><img src="screenshots/datos.png" alt="Datos SQLite"></td>
+  </tr>
+</table>
+
+<sub>Capturas con datos simulados.</sub>
+
+</div>
 
 Vigila en una sola pantalla tus servicios `systemd`, el sistema, los logs y las bases SQLite, sin agentes ni dependencias externas.
 
